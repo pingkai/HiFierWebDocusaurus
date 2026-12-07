@@ -6,7 +6,7 @@ const darkCodeTheme = themes.dracula;
 /** @type {import('@docusaurus/types').DocusaurusConfig} */
 (
   module.exports = {
-    title: "HiFier, HiFi Music Player",
+    title: "HiFier",
     tagline:
       "Experience the ultimate music player with high-quality audio and seamless playback.",
     url: "https://hifier.mediacare.top",
@@ -61,9 +61,9 @@ const darkCodeTheme = themes.dracula;
       /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
       ({
         navbar: {
-          title: "Hifier Music Player",
+          title: "HiFier Music Player",
           logo: {
-            alt: "My Site Logo",
+            alt: "HiFier Logo",
             src: "https://s2.loli.net/2025/01/17/LISQt2T7lwN9ZRb.png",
           },
           items: [
