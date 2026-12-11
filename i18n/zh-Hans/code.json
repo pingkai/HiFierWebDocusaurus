@@ -217,5 +217,41 @@
   },
   "homepage.features.playlist.description": {
     "message": "用完全可定制的播放列表来整理您的音乐"
+  },
+  "homepage.badge.appStore": {
+    "message": "https://s2.loli.net/2025/10/11/hVNlg9kKWyzPuUr.png",
+    "description": "App Store download badge image URL"
+  },
+  "homepage.badge.googlePlay": {
+    "message": "https://files.seeusercontent.com/2026/04/07/Tmu0/GetItOnGooglePlay_Badge_Web_colo.png",
+    "description": "Google Play download badge image URL"
+  },
+  "homepage.badge.androidApk": {
+    "message": "https://files.seeusercontent.com/2026/07/16/gKr2/116086122-1024x303-1.png",
+    "description": "Android APK download badge image URL"
+  },
+  "homepage.hero.tagline": {
+    "message": "专业高解析度音乐播放器"
+  },
+  "homepage.hero.subtitle": {
+    "message": "支持 USB DAC 硬件独占与 DoP 源码输出，兼容 DSD、SACD ISO、CUE 分轨及 AutoEq 耳机校准。"
+  },
+  "homepage.badge.appStore.alt": {
+    "message": "在 App Store 下载 HiFier"
+  },
+  "homepage.badge.googlePlay.alt": {
+    "message": "在 Google Play 获取 HiFier"
+  },
+  "homepage.badge.androidApk.alt": {
+    "message": "下载 HiFier Android 安装包 (APK)"
+  },
+  "homepage.hero.previewAlt": {
+    "message": "HiFier 无损音乐播放器手机界面预览"
+  },
+  "homepage.meta.title": {
+    "message": "高解析度音乐播放器"
+  },
+  "homepage.meta.description": {
+    "message": "HiFier 官方主页：面向发烧友的跨平台无损音乐播放器，支持 USB DAC 硬件独占、DoP 源码输出、DSD/SACD ISO、CUE 分轨、AutoEq 耳机校准及 NAS/网盘串流。"
   }
 }
