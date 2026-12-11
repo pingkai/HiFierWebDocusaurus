@@ -89,7 +89,7 @@ function HomepageHeader(): React.JSX.Element {
             >
               <img
                 src={AppStoreBadge}
-                className="h-auto w-32 rounded-lg transition-transform duration-300 group-hover:brightness-105 sm:w-36 xl:w-40"
+                className="h-14 w-36 rounded-lg transition-transform duration-300 group-hover:brightness-105 sm:w-36 xl:w-40"
                 alt={translate({
                   id: 'homepage.badge.appStore.alt',
                   message: 'Download HiFier on the App Store',
@@ -105,7 +105,7 @@ function HomepageHeader(): React.JSX.Element {
             >
               <img
                 src={GooglePlayBadge}
-                className="h-auto w-36 rounded-lg transition-transform duration-300 group-hover:brightness-105 sm:w-40 xl:w-44"
+                className="h-14 w-36 rounded-lg transition-transform duration-300 group-hover:brightness-105 sm:w-40 xl:w-44"
                 alt={translate({
                   id: 'homepage.badge.googlePlay.alt',
                   message: 'Get HiFier on Google Play',
@@ -117,11 +117,11 @@ function HomepageHeader(): React.JSX.Element {
               href="https://www.pgyer.com/hifier"
               target="_blank"
               rel="noopener noreferrer"
-              className="group focus-visible:outline-accent inline-flex shrink-0 items-center rounded-xl p-1 transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.03] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2"
+              className="group focus-visible:outline-accent inline-flex shrink-0 items-center rounded-xl border-2 border-[#FFFFFF77] transition-all duration-300 ease-out hover:-translate-y-1 hover:scale-[1.03] hover:shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2"
             >
               <img
                 src={AndroidAPKBadge}
-                className="h-auto w-36 rounded-lg transition-transform duration-300 group-hover:brightness-105 sm:w-40 xl:w-44"
+                className="h-14 w-36 rounded-lg transition-transform duration-300 group-hover:brightness-105 sm:w-40 xl:w-44"
                 alt={translate({
                   id: 'homepage.badge.androidApk.alt',
                   message: 'Download HiFier Android APK',
