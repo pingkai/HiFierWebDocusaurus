@@ -1,14 +1,14 @@
 {
   "title": {
-    "message": "Blog",
+    "message": "HiFier 的博客",
     "description": "The title for the blog used in SEO"
   },
   "description": {
-    "message": "Blog",
+    "message": "获取 HiFier 高解析度音乐播放器的最新动态。",
     "description": "The description for the blog used in SEO"
   },
   "sidebar.title": {
-    "message": "Recent posts",
+    "message": "最新动态",
     "description": "The label for the left sidebar"
   }
 }

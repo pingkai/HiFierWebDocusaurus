@@ -31,8 +31,8 @@
   --hifier-accent: #D9AB74;
   --hifier-accent-soft: rgba(217, 171, 116, 0.24);
   --hifier-surface: #FAF3EB;
-  --hifier-surface-subtle: rgba(250, 243, 235, 0.55);
-  --hifier-card: rgba(255, 255, 255, 0.78);
+  --hifier-surface-subtle: rgba(255, 255, 255, 0.78);
+  --hifier-card: rgba(250, 243, 235, 0.55);
   --hifier-card-hover: #FFFFFF;
   --hifier-ink: #33271F;
   --hifier-ink-muted: rgba(74, 56, 44, 0.86);
