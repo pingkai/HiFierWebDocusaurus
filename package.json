@@ -29,7 +29,12 @@
     "@docusaurus/module-type-aliases": "^3.10.2",
     "@docusaurus/tsconfig": "^3.0.0",
     "@docusaurus/types": "^3.10.2",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/react": "^18.2.29",
+    "postcss": "^8.5.34",
+    "prettier": "^3.10.2",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "tailwindcss": "^4.3.5",
     "typescript": "~5.2.2"
   },
   "engines": {
