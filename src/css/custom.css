@@ -1,19 +1,75 @@
-/**
- * Any CSS included here will be global. The classic template
- * bundles Infima by default. Infima is a CSS framework designed to
- * work well for content-centric websites.
- */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
 
-/* You can override the default Infima variables here. */
+@theme {
+  --color-accent: var(--hifier-accent);
+  --color-accent-soft: var(--hifier-accent-soft);
+  --color-surface: var(--hifier-surface);
+  --color-surface-subtle: var(--hifier-surface-subtle);
+  --color-card: var(--hifier-card);
+  --color-card-hover: var(--hifier-card-hover);
+  --color-ink: var(--hifier-ink);
+  --color-ink-muted: var(--hifier-ink-muted);
+  --color-hairline: var(--hifier-hairline);
+}
+
 :root {
   --ifm-color-primary: #D9AB74;
-  --ifm-color-primary-dark: rgb(33, 175, 144);
-  --ifm-color-primary-darker: rgb(31, 165, 136);
-  --ifm-color-primary-darkest: rgb(26, 136, 112);
-  --ifm-color-primary-light: rgb(70, 203, 174);
-  --ifm-color-primary-lighter: rgb(102, 212, 189);
-  --ifm-color-primary-lightest: rgb(146, 224, 208);
+  --ifm-color-primary-dark: #D09B5C;
+  --ifm-color-primary-darker: #CB9350;
+  --ifm-color-primary-darkest: #B07938;
+  --ifm-color-primary-light: #E2BB8C;
+  --ifm-color-primary-lighter: #E7C398;
+  --ifm-color-primary-lightest: #F1D9BC;
   --ifm-code-font-size: 95%;
+
+  /* 锁定 Hero 区域背景为原始暖米色 */
+  --ifm-hero-background-color: #FAF3EB;
+
+  /* 白天 / 浅色模式 */
+  --hifier-accent: #D9AB74;
+  --hifier-accent-soft: rgba(217, 171, 116, 0.24);
+  --hifier-surface: #FAF3EB;
+  --hifier-surface-subtle: rgba(250, 243, 235, 0.55);
+  --hifier-card: rgba(255, 255, 255, 0.78);
+  --hifier-card-hover: #FFFFFF;
+  --hifier-ink: #33271F;
+  --hifier-ink-muted: rgba(74, 56, 44, 0.86);
+  --hifier-hairline: rgba(51, 39, 31, 0.12);
+
+  --ifm-footer-background-color: var(--hifier-surface);
+  --ifm-footer-color: var(--hifier-ink-muted);
+  --ifm-footer-link-color: var(--hifier-ink);
+  --ifm-footer-link-hover-color: var(--hifier-accent);
+  --ifm-footer-title-color: var(--hifier-ink);
+}
+
+html[data-theme="dark"] {
+  /* 夜晚模式下 Hero 同样保持 #FAF3EB（如果希望夜晚变黑，改成 var(--hifier-surface) 即可） */
+  --ifm-hero-background-color: #FAF3EB;
+
+  /* 夜晚 / 深色模式 */
+  --hifier-accent: #E2B882;
+  --hifier-accent-soft: rgba(217, 171, 116, 0.18);
+  --hifier-surface: #141210;
+  --hifier-surface-subtle: #191613;
+  --hifier-card: rgba(34, 29, 25, 0.82);
+  --hifier-card-hover: rgba(44, 38, 33, 0.96);
+  --hifier-ink: #F5EDE3;
+  --hifier-ink-muted: rgba(232, 220, 206, 0.78);
+  --hifier-hairline: rgba(245, 237, 227, 0.12);
+
+  --ifm-footer-background-color: var(--hifier-surface);
+  --ifm-footer-color: var(--hifier-ink-muted);
+  --ifm-footer-link-color: var(--hifier-ink);
+  --ifm-footer-link-hover-color: var(--hifier-accent);
+  --ifm-footer-title-color: var(--hifier-ink);
+}
+
+.footer {
+  border-top: 1px solid var(--hifier-hairline);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .docusaurus-highlight-code-line {
@@ -23,6 +79,6 @@
   padding: 0 var(--ifm-pre-padding);
 }
 
-html[data-theme='dark'] .docusaurus-highlight-code-line {
+html[data-theme="dark"] .docusaurus-highlight-code-line {
   background-color: rgba(0, 0, 0, 0.3);
 }

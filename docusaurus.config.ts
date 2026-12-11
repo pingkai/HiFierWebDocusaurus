@@ -75,7 +75,6 @@ const config: Config = {
       ],
     },
     footer: {
-      style: "dark",
       links: [
         {
           title: " ",
@@ -98,6 +97,8 @@ const config: Config = {
       darkTheme: prismThemes.dracula,
     },
   } satisfies Preset.ThemeConfig,
+
+  plugins: ["./src/plugins/plugin-tailwindcss.ts"],
 };
 
 export default config;
